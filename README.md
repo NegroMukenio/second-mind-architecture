@@ -1,8 +1,8 @@
-# Second Mind: arquitectura de un stack personal de agentes
+# Secondmind: arquitectura de un stack personal de agentes
 
-> **English summary.** Second Mind is a personal, always-on multi-agent system: one coordinator agent that talks to its owner and delegates to specialist agents, a shared memory that every surface can read, and a doctrine (the agents' instructions) versioned in git and deployed through gated checks. This repository documents the architecture, the design decisions and the patterns behind it, so others can build something similar. It contains no code from the running system and no credentials, hosts or personal data.
+> **English summary.** Secondmind is a personal, always-on multi-agent system: one coordinator agent that talks to its owner and delegates to specialist agents, a shared memory that every surface can read, and a doctrine (the agents' instructions) versioned in git and deployed through gated checks. This repository documents the architecture, the design decisions and the patterns behind it, so others can build something similar. It contains no code from the running system and no credentials, hosts or personal data.
 
-Second Mind es un sistema personal de agentes autónomos que corre 24/7. Lo armo y lo opero yo, y este repo explica cómo está pensado: qué piezas tiene, cómo se hablan, y por qué se tomó cada decisión.
+Secondmind es un sistema personal de agentes autónomos que corre 24/7. Lo armo y lo opero yo, y este repo explica cómo está pensado: qué piezas tiene, cómo se hablan, y por qué se tomó cada decisión.
 
 No es el código del sistema en producción. Es la arquitectura y los patrones, contados para que cualquiera pueda replicarlos o discutirlos.
 
